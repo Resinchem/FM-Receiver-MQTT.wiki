@@ -14,7 +14,7 @@ After completing the initial upload via USB, it is possible to then update the m
 - Verify you have the right board selected
 - For the port, select the network port 'ota_host_name at *your-controller-ip-address*' (ota_host_name is the name you defined in the Settings file)
 
-<< IMAGE OTA_Updates_Arduino>>
+![OTA_Updates_Arudino](https://github.com/Resinchem/FM-Receiver-MQTT/assets/55962781/243c04d8-9e10-4e36-bf28-52d4af40a956)
 
 If you do not see the controller IP address listed under network ports, see the mDNS prerequisites above.  You might also try restarting the controller and relaunching the Arduino IDE.  I have found that on occasion, the port disappears.  But a restart of the controller generally resolves this issue.  You may also need to increase the ```ota_boot_time_window``` in the settings file (see the Credentials and Settings wiki topic).
 
@@ -22,8 +22,7 @@ If you do not see the controller IP address listed under network ports, see the 
 - Open a web browser and enter the IP address of your controller followed by /otaupdate (**example:** *http:\//192.168.1.215/otaupdate*)
 - The web browser should return a message that the controller is ready to accept an upload:
 
-<< IMAGE OTA_UPDATE_WEB>>
-
+![OTA_Updates_Web](https://github.com/Resinchem/FM-Receiver-MQTT/assets/55962781/3765bb2d-e25e-4bad-967e-0a729f91b6bf)
 
 
 - Click the Upload button in the Arduino IDE to upload your new file.  If a successful connection is made, the output window of the IDE should show Uploading..........
