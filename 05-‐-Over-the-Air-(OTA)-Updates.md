@@ -33,7 +33,7 @@ If you do not see the controller IP address listed under network ports, see the 
 ## Performing an OTA Reboot/Restart
 In addition to uploading code to the controller, you can also remotely issue a reboot or restart of the controller.  The reboot will occur within a few seconds of issuing the restart command.
 
-To reboot the controller remotely, simply enter the IP address of the controller, followed by /restart (**Example**: *http:\//192.168.1.215/restart*)
+To reboot the controller remotely, simply enter the IP address of the controller, followed by /restart (**Example**: *http:\//192.168.1.225/restart*)
 
 ## Upgrading
 If a new version is released in this repository and you wish to upgrade, read the release notes carefully.  If the release does not contain new features that require modifications to the Credentials.h or Settings.h files (this will be explicitely stated in the release notes if new versions of these files are necessary), you should only replace the fm_receiver_mqtt.ino file and not overwrite your existing Credentials.h or Settings.h files.  That way, you will maintain all of your connection, credential and setting information. But it may be necessary to reset your client/host options and FM presets if you changed them previously. If a new Credentials.h or Settings.h file is required, the release notes will contain more information on applying those changes.
