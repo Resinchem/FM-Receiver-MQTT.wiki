@@ -16,7 +16,7 @@ With that in mind, please see the following caveats and limitations:
 
 - The code was written for, and tested with, the Wemos D1 Mini.  It should theoretically work with any ESP8266 board, but this has not been tested.
 
-- The code contains precursor compilation statements to also work with an ESP32.  It was confirmed to work with the ESP32 mini, but only cursory testing was done.  There may or may not be issues with the ESP32.
+- The code contains preprocessor directives to also work with an ESP32.  It was confirmed to work with the ESP32 mini, but only cursory testing was done.  There may or may not be issues with the ESP32.
 
 - As written, MQTT is technically not required, but seeing as this is the primary purpose of this repo, if you do not need MQTT (or WiFi connectivity), you'd be better off just using the RADIO library directly.
 
